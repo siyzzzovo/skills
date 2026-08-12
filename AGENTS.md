@@ -7,4 +7,5 @@
 - Keep only `name` and `description` in `SKILL.md` frontmatter.
 - Keep `SKILL.md` concise; add `scripts/`, `references/`, or `assets/` only when used.
 - Keep `agents/openai.yaml` aligned with the Skill.
+- Make every personal Skill explicitly invoked by setting `policy.allow_implicit_invocation: false` in `agents/openai.yaml`.
 - Run `npm run validate` after every Skill change.

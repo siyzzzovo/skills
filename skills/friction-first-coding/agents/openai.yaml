@@ -1,0 +1,7 @@
+interface:
+  display_name: "Friction First Coding"
+  short_description: "Automate familiar work, preserve new friction"
+  default_prompt: "Use $friction-first-coding to automate scopes in my friction profile while keeping unfamiliar reasoning and implementation user-led."
+
+policy:
+  allow_implicit_invocation: false

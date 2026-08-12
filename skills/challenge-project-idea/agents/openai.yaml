@@ -2,3 +2,6 @@ interface:
   display_name: "Challenge Project Idea"
   short_description: "Pressure-test project value without killing exploration"
   default_prompt: "Use $challenge-project-idea to pressure-test this project idea fairly and identify the cheapest useful next step."
+
+policy:
+  allow_implicit_invocation: false
