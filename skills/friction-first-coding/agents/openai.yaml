@@ -1,7 +1,7 @@
 interface:
   display_name: "Friction First Coding"
-  short_description: "Automate familiar work, preserve new friction"
-  default_prompt: "Use $friction-first-coding to automate scopes in my friction profile while keeping unfamiliar reasoning and implementation user-led."
+  short_description: "Route coding ownership and scaffold new concepts"
+  default_prompt: "Use $friction-first-coding to follow my ownership profile and keep practice scopes user-led with the rationale, prerequisites, mental model, and API usage needed for each slice."
 
 policy:
   allow_implicit_invocation: false
