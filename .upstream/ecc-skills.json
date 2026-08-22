@@ -1,0 +1,20 @@
+{
+    "source": {
+      "repo": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC.git",
+      "ref": "main",
+      "resolvedAtCommit": "d8409a4b0813771235555e32e3d8046a73988bfa"
+    },
+    "skills": [
+      {
+        "name": "codebase-onboarding",
+        "pathHint": "skills/codebase-onboarding",
+        "treeSha": "0b07c79e5f5b4d54047eaeaffb484a30d6332012"
+      },
+      {
+        "name": "code-tour",
+        "pathHint": "skills/code-tour",
+        "treeSha": "43f77e87d04a7459abacc3ef7d08a59a434b8f35"
+      }
+    ]
+  }
