@@ -3,7 +3,10 @@
       "repo": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC.git",
       "ref": "main",
-      "resolvedAtCommit": "d8409a4b0813771235555e32e3d8046a73988bfa"
+      "resolvedAtCommit": "d8409a4b0813771235555e32e3d8046a73988bfa",
+      "ignoredPathPatterns": [
+        "^docs/[^/]+/skills/"
+      ]
     },
     "skills": [
       {
