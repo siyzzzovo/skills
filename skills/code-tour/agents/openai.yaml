@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Tour"
+  short_description: "Create a verified, persona-targeted walkthrough through real code"
+  default_prompt: "Use $code-tour to create a focused CodeTour walkthrough for this codebase or subsystem with verified anchors."

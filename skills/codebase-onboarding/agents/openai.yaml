@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codebase Onboarding"
+  short_description: "Map an unfamiliar repository without guessing or modifying it"
+  default_prompt: "Use $codebase-onboarding to explain this repository, trace one representative flow, and identify the safest starting points for common changes."
