@@ -1,0 +1,66 @@
+name: Check ECC skill updates
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 9 * * 1"
+      timezone: "Asia/Shanghai"
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout skills repository
+        uses: actions/checkout@v7
+
+      - name: Clone ECC
+        run: |
+          git clone \
+            --depth 1 \
+            --branch main \
+            --no-checkout \
+            https://github.com/affaan-m/ECC.git \
+            "$RUNNER_TEMP/ecc"
+
+      - name: Check selected skills
+        id: check
+        run: |
+          node scripts/check-upstream-skills.mjs \
+            "$RUNNER_TEMP/ecc" \
+            .upstream/ecc-skills.json
+
+      - name: Add report to workflow summary
+        if: steps.check.outputs.report != ''
+        env:
+          REPORT_PATH: ${{ steps.check.outputs.report }}
+        run: |
+          cat "$REPORT_PATH" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Open notification issue
+        if: steps.check.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPORT_PATH: ${{ steps.check.outputs.report }}
+        run: |
+          issue_number="$(
+            gh issue list \
+              --state open \
+              --limit 100 \
+              --json number,title \
+              --jq '.[] | select(.title == "ECC upstream skills changed") | .number' \
+              | head -n 1
+          )"
+
+          if [ -z "$issue_number" ]; then
+            gh issue create \
+              --title "ECC upstream skills changed" \
+              --assignee "$GITHUB_REPOSITORY_OWNER" \
+              --body-file "$REPORT_PATH"
+          else
+            echo "Notification issue #$issue_number is already open."
+          fi
