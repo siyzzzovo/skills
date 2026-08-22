@@ -8,6 +8,7 @@
   },
   "scripts": {
     "create": "node ./scripts/create-skill.mjs",
+    "eval:friction-first": "node ./scripts/eval-friction-first.mjs",
     "validate": "node ./scripts/validate.mjs",
     "install": "node ./scripts/install-skill.mjs"
   }

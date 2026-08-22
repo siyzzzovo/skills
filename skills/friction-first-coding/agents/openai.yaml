@@ -1,0 +1,7 @@
+interface:
+  display_name: "Friction First Coding"
+  short_description: "Route coding ownership and scaffold new concepts"
+  default_prompt: "Use $friction-first-coding to follow my ownership profile, establish an information-closed causal model before asking me to reason or code in practice scopes, and provide version-correct API lookup at the guided boundary."
+
+policy:
+  allow_implicit_invocation: false

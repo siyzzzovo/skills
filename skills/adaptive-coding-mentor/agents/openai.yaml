@@ -1,0 +1,7 @@
+interface:
+  display_name: "Adaptive Coding Mentor"
+  short_description: "Match plan execution to demonstrated capability"
+  default_prompt: "Use $adaptive-coding-mentor to execute this accepted plan, pausing only before unfamiliar implementation mechanisms I should learn to own."
+
+policy:
+  allow_implicit_invocation: false
